@@ -109,8 +109,8 @@
 
     /* Hero */
     .hero {
-      box-sizing: border-box; min-height: 100vh; display: grid; align-items: center;
-      justify-items: center; gap: 28px; padding: 96px 24px 40px;
+      box-sizing: border-box; display: grid; align-items: start; align-content: start;
+      justify-items: center; gap: 28px; padding: 88px 24px 40px;
     }
     .logo-col { display: flex; justify-content: center; align-items: center; width: 100%; }
     .logo-stack { display: grid; height: min(46vh, 360px); aspect-ratio: 240 / 380; }
@@ -141,6 +141,7 @@
     @media (min-width: 900px) {
       .hero { grid-template-columns: 1fr 1fr; gap: 0; padding: 96px 48px 40px; max-width: 1400px; margin: 0 auto; }
       .logo-col { animation: toLeft 1.9s 3.5s cubic-bezier(.65, 0, .25, 1) both; }
+      .tv { animation-delay: 5.4s; }
       .logo-stack { height: min(64vh, 560px); }
       .canvas-col { justify-self: center; width: min(100%, 680px); }
     }
